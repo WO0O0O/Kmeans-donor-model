@@ -18,3 +18,6 @@ Engineered and deployed an unsupervised machine learning model (K-Means Clusteri
 
 ## Impact
 Enabled data-driven decision making for targeted fundraising campaigns by identifying distinct donor segments based on giving patterns.
+
+## Data Visualisations
+![Donor Segmentation Visualizations](./graphs.jpeg)
